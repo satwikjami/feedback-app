@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Company Feedback Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Company Feedback Portfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="#feedback-form">Leave Feedback</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="feedback-form" class="form-section">
+    <div class="container">
+      <h2>Leave Your Feedback</h2>
+      <form id="feedbackForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="text" id="company" placeholder="Company Name" required />
+        <textarea id="message" placeholder="Your Feedback" rows="5" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="confirmationMessage"></p>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2>Client Testimonials</h2>
+      <div id="feedbackList" class="feedback-list">
+        <!-- Feedbacks will appear here -->
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Your Company. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
